@@ -1,13 +1,39 @@
+
 ## 👋 Hi there, I'm Pooreum Jung
 
-I'm a Backend Developer focused on building reliable and scalable systems.
+I'm an IT Engineer interested in backend development.
 
-As a Computer Science student at Soongsil University, I enjoy turning ideas into production-ready services.<br>
-My interests lie in backend architecture, distributed systems, databases, and cloud infrastructure.
+My interests include databases, distributed systems, and cloud infrastructure.
 
-Experienced in developing and operating real-world services,<br> I'm continuously exploring better ways to design, build, and operate software systems.
+I enjoy learning new technologies and building better software.
 
 📌 For my blog, solved.ac profile, and contact information, check the left panel!
+
+<br>
+
+## Experience
+
+### 💼 Work Experience
+
+- **NH농협손해보험** - IT Engineer (`2027.01 ~ `)
+
+### 🌱 Activities
+
+- **Team EAT-SSU** - Server Developer (`2026.01 ~ 2026.12`)
+- **KUSITMS 34th** - Backend Developer & Head of Education Planning Team (`2026.07 ~ 2026.12`)
+- **영 이노베이터 드림 프로젝트 2026** - (`2026.04 ~ 2026.07`)
+- **KUSITMS 33rd** - Backend Developer (`2026.02 ~ 2026.06`)
+- **University Makeus Challenge (UMC) 9th** - Spring Boot Senior (`2025.09 ~ 2026.02`)
+- **IT’s TIME 8th** - Backend Developer (`2025.09 ~ 2026.01`)
+- **Sigma Technology** - Backend Developer (`2024.10 ~ 2025.05`)
+- **SSU CSE Student Council** - President (`2021.12 ~ 2022.11`)
+
+### 🏆 Awards
+
+- **KUSITMS 34th Verty 기업 연계 프로젝트** - Excellence Award (`2026.09`)
+- **KUSITMS 33rd Meetup Day** - Excellence Award (`2026.06`) · [SEMOSAN](https://github.com/SEMOSAN/SEMOSAN_BE)
+- **KUSITMS 33rd LG 기업 연계 프로젝트** - Best Practice Award (`2026.04`)
+- **UMC 9th Demoday** - Excellence Award (`2026.02`) · [Areumdap](https://github.com/AreumDap/Areumdap-backend)
 
 <br>
 
@@ -20,7 +46,7 @@ Experienced in developing and operating real-world services,<br> I'm continuousl
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Frameworks 
+### Frameworks
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
@@ -34,40 +60,24 @@ Experienced in developing and operating real-world services,<br> I'm continuousl
 ### Monitoring
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
 
 ### Infrastructure & DevOps
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-
-<br>
-
-##  Experience
-
-### 🌱 Activities
-
-- **Team EAT-SSU** - Server Developer (`2026.01 ~ Present`)
-- **KUSITMS 34th** - Backend Developer & Head of Education Planning Team (`2026.07 ~ Present`)
-- **영 이노베이터 드림 프로젝트 2026** - (`2026.04 ~ 2026.07`) 
-- **KUSITMS 33rd** - Backend Developer (`2026.02 ~ 2026.06`)
-- **University Makeus Challenge (UMC) 9th** - Spring Boot Senior (`2025.09 ~ 2026.02`)
-- **IT’s TIME 8th** - Backend Developer (`2025.09 ~ 2026.01`)
-- **Sigma Technology** - Backend Developer (`2024.10 ~ 2025.05`)
-- **SSU CSE Student Council** - President (`2021.12 ~ 2022.11`)
-
-### 🏆 Awards
-- **KUSITMS 34th Verty 기업 연계 프로젝트** - Excellence Award (`2026.09`) 
-- **KUSITMS 33rd Meetup Day** - Excellence Award (`2026.06`) · [SEMOSAN](https://github.com/SEMOSAN/SEMOSAN_BE)
-- **KUSITMS 33rd LG 기업 연계 프로젝트** -  Best Practice Award(`2026.04`)
-- **UMC 9th Demoday** - Excellence Award (`2026.02`) · [Areumdap](https://github.com/AreumDap/Areumdap-backend)
+### Testing
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 
 <br>
 
 ## Certifications
 
-- TOEIC Speaking IH  (`2026.09`)
+- TOEIC Speaking IH (`2026.09`)
 - 정보처리기사 (`2026.06`)
 - TOPCIT Level 3 (`2026.06`)
 - SQL Developer (SQLD) (`2026.03`)
