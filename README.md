@@ -27,6 +27,7 @@ I enjoy learning new technologies and building better software.
 - **IT’s TIME 8th** - Backend Developer (`2025.09 ~ 2026.01`)
 - **Sigma Technology** - Backend Developer (`2024.10 ~ 2025.05`)
 - **SSU CSE Student Council** - President (`2021.12 ~ 2022.11`)
+- **SSU CSE Student Council** - Administrative Staff (`2021.04 ~ 2021.11`)
 
 ### 🏆 Awards
 
